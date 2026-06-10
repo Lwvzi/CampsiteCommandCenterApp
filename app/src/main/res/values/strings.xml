@@ -3,7 +3,7 @@
     <string name="splash_title">
         Campsite Command Center.
     </string>
-    <string name="loadingText">loading...</string>
+    <string name="loadingText">Loading...</string>
     <string name ="main_title">Campsite Command Center</string>
     <string name="total_items_label">Total Items Packed</string>
     <string name ="display_gear">Display Gear</string>

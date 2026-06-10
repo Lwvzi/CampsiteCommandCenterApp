@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">CampsiteCommandCenterApp</string>
+    <string name="splash_title">
+        Campsite Command Center.
+    </string>
+    <string name="loadingText">loading...</string>
 </resources>
